@@ -1,12 +1,12 @@
-# 🧬 Lab Results Dashboard (May Project)
+# 🧬 Lab Results Dashboard (Summer Project)
 
 ## 📋 Overview
-This project is a command-line dashboard for viewing and analyzing laboratory results, designed with clinical insight and built using Python. It processes real or mock lab data from CSV files and flags abnormal results based on reference ranges.
+This project is a command-line dashboard for viewing and analyzing laboratory results, designed with clinical insight and built using Python. It processes mock lab data from CSV files and flags abnormal results based on reference ranges.
 
 ---
 
 ## 🎯 Purpose
-As someone with a background in medical laboratory science and a growing skillset in Python and data analysis, this project bridges both worlds. It simulates the early stages of an electronic lab result interface — a valuable tool in healthcare informatics.
+As someone with a background in medical laboratory science and a growing skillset in Python and data analysis, this project bridges both worlds. It simulates the early stages of an electronic lab result interface- a valuable tool in healthcare informatics.
 
 ---
 
@@ -33,7 +33,7 @@ The app uses a structured CSV file with the following fields:
 
 ## 🛠️ Features (In Progress)
 - [x] Load CSV data using `pandas`
-- [ ] View all lab results by patient ID
+- [x] View all lab results by patient ID
 - [ ] Automatically flag results as `LOW`, `NORMAL`, or `HIGH`
 - [ ] Plot test trends over time with `matplotlib` or `plotly`
 - [ ] Add CLI input to filter by patient or test type
