@@ -35,7 +35,7 @@ The app uses a structured CSV file with the following fields:
 - [x] Load CSV data using `pandas`
 - [x] View all lab results by patient ID
 - [x] Automatically flag results as `LOW`, `NORMAL`, or `HIGH`
-- [ ] Plot test trends over time with `matplotlib` or `plotly`
+- [x] Plot test trends over time with `matplotlib` or `plotly`
 - [x] Add CLI input to filter by patient or test type
 - [ ] Export flagged results to a new CSV
 
