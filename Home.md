@@ -48,7 +48,7 @@ The app uses a structured CSV file with the following fields:
 
 ---
 
-## 💡 Future Directions
+## 💡 Possible Future Directions
 - Add Streamlit interface for simple web-based interaction
 - Explore HL7/FHIR lab result formatting
 - Integrate patient summary exports (PDF or Excel)
